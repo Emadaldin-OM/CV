@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imadaldin Alnaimee – Software Engineer & IT Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#eef2f3;--surface:#fff;--ink:#14232b;--muted:#4d6068;--line:#cfd9dc;--accent:#0d6b6b;--accent-ink:#fff;--sun:#e0a526;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a1f;--surface:#162329;--ink:#e8f0f2;--muted:#9fb3ba;--line:#2a3b43;--accent:#4fc3bd;--accent-ink:#0f1a1f}}
+:root[data-theme="dark"]{--bg:#0f1a1f;--surface:#162329;--ink:#e8f0f2;--muted:#9fb3ba;--line:#2a3b43;--accent:#4fc3bd;--accent-ink:#0f1a1f}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding:18px 0;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+header.hero{padding:48px 0 56px}
+.hero h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;letter-spacing:-.02em}
+.role{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;padding:4px;margin:26px 0 20px;gap:4px}
+.role button{font:500 15px "IBM Plex Sans",sans-serif;border:0;background:none;color:var(--ink);padding:8px 18px;border-radius:999px;cursor:pointer}
+.role button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.hero p.lead{max-width:62ch;font-size:1.15rem;margin:0 0 22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted);font-size:15px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:500}
+.btn.alt{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:26px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.proj h3{font-size:1.45rem;margin-bottom:6px}
+.stack{color:var(--accent);font-size:14px;margin:0 0 12px}
+.proj ul{padding-left:18px;margin:0}
+.proj li{margin-bottom:6px}
+.tag{display:inline-block;font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:1px 8px;margin-bottom:10px}
+.job{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--sun);border-radius:14px;padding:24px}
+.job h3{font-size:1.4rem}.job .when{color:var(--muted);margin:2px 0 14px}
+.job li{margin-bottom:7px}
+.skills{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.skills h3{font-size:1.1rem;margin-bottom:8px}
+.skills p{margin:0;color:var(--muted)}
+.skills .focus{color:var(--ink);font-weight:500}
+.wins{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.win{padding:20px 24px;border-radius:14px;background:var(--ink);color:var(--bg)}
+.win b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.35rem;display:block}
+.cols{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.cols ul{margin:0;padding-left:18px}.cols li{margin-bottom:8px}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:15px}
+.icons{display:flex;gap:12px;margin-top:22px}
+.demo{margin-top:16px;padding:9px 18px}
+.ic{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
+.ic:hover{background:var(--ink);color:var(--bg)}
+.ic svg,.btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn svg{vertical-align:-5px;margin-inline-end:8px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections">
+<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">Education</a><a href="#contact">Contact</a>
+</nav>
+
+<header class="hero">
+<h1>Imadaldin Alnaimee</h1>
+<div class="role" role="group" aria-label="Choose a focus">
+<button type="button" id="b-dev" aria-pressed="true">Software engineer</button>
+<button type="button" id="b-it" aria-pressed="false">IT support</button>
+</div>
+<p class="lead" id="lead"></p>
+<div class="meta"><span>Al Buraimi, Oman</span><span id="loc">Able to work from Muscat</span><span>Arabic (native) · English (IELTS 5.5)</span></div>
+<div class="btns"><a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#contact">Get in touch</a></div>
+<div class="icons">
+<a class="ic" href="https://wa.me/96897858277" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 8.5c.3 3 2.9 5.700 6 6.500l1.500-1.500-2-1-1 .8c-1-.4-1.900-1.300-2.300-2.300l.8-1-1-2z"/></svg></a>
+<a class="ic" href="tel:+96897858277" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+<a class="ic" href="mailto:alnaimee2002@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+<a class="ic" href="https://www.linkedin.com/in/imaduddin-al-naeemi-95730b417" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.500v.01M12 17v-6M12 13c0-1.500 1-2 2.200-2S16 11.800 16 13v4"/></svg></a>
+<a class="ic" href="https://github.com/Emadaldin-OM" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.500-4-2-6-2.500M15 21v-3.500c0-1 .1-1.400-.5-2 2.800-.3 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.1-3.200s-1-.3-3.400 1.300a11.700 11.700 0 0 0-6.200 0C6.600 2.800 5.600 3.100 5.600 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4.200 9.500c0 4.600 2.700 5.700 5.500 6-.6.600-.6 1.200-.5 2V21"/></svg></a>
+</div>
+</header>
+</div>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="grid">
+<article class="proj">
+<span class="tag">Graduation project · 2026</span>
+<h3>Misfar</h3>
+<p class="stack">React.js, Redux, Node.js, Express.js, PostgreSQL, Figma</p>
+<ul>
+<li>An AI-powered smart tourism platform for Oman. I founded the project, managed a multidisciplinary team, and built the backend and full stack from database to UI.</li>
+<li>Designed the UI/UX in Figma and built it in React with Redux.</li>
+<li>Built an AI trip-planning system and an LLM-powered chatbot for personalized travel recommendations.</li>
+<li>Added destination search, interactive maps, user alerts, a profile dashboard, and an admin dashboard for managing content.</li>
+</ul>
+<a class="btn demo" href="https://misfar-frontend.onrender.com/" target="_blank" rel="noopener">Live demo</a>
+</article>
+<article class="proj">
+<span class="tag">Independent project · 2026</span>
+<h3>W2V (Waste2Value)</h3>
+<p class="stack">B2B platform</p>
+<ul>
+<li>A platform where factories exchange waste and by-products as inputs for new production.</li>
+<li>Uses AI to help companies find suitable matches.</li>
+<li>Built independently.</li>
+</ul>
+<a class="btn demo" href="https://w2v-app.onrender.com/" target="_blank" rel="noopener">Live demo</a>
+</article>
+<article class="proj">
+<span class="tag">Academic project · 2023</span>
+<h3>Blood Bank Management System</h3>
+<p class="stack">HTML, PHP, MySQL</p>
+<ul><li>A web system to manage blood donor records, inventory, and hospital requests.</li></ul>
+</article>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<article class="job">
+<h3>IT / Networks Trainee (graduation training, Efada)</h3>
+<p class="when">Al Buraimi Health City, Oman · Jul – Aug 2026</p>
+<ul>
+<li>Resolved hardware, software, and system issues for users across the health city and hospital.</li>
+<li>Configured server network points and migrated data from old devices to new ones.</li>
+<li>Installed new devices on the Al Shifa system and kept an inventory of newly added devices.</li>
+<li>Registered new users, assigned access permissions (for example, enabling pharmacists to dispense medications), and trained them on the system.</li>
+<li>Worked on databases for the leave-management system and patient scheduling (daily patient counts and appointment timing).</li>
+<li>Repaired printers and installed laser printers used at patient registration to print information labels.</li>
+<li>Worked in Records: opened patient files and verified information accuracy before each step.</li>
+</ul>
+</article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="skills">
+<div data-k="dev"><h3>Languages</h3><p>JavaScript, Python, Java, PHP, SQL, HTML/CSS</p></div>
+<div data-k="dev"><h3>Frontend</h3><p>React.js, Redux, PWA, responsive design, Figma</p></div>
+<div data-k="dev"><h3>Backend and databases</h3><p>Node.js, Express.js, REST APIs, PostgreSQL, MySQL</p></div>
+<div data-k="it"><h3>IT support</h3><p>End-user troubleshooting, hardware and software maintenance, user accounts and permissions, device installation and migration, asset inventory, printer support</p></div>
+<div data-k="it"><h3>Networking and systems</h3><p>TCP/IP, DNS, DHCP, network configuration, Linux administration, Cisco Packet Tracer</p></div>
+<div><h3>Cloud and security</h3><p>AWS (EC2, IAM, S3), CompTIA Security+ (training), Burp Suite (lab use)</p></div>
+<div><h3>Tools</h3><p>Git/GitHub, Linux</p></div>
+<div data-k="dev"><h3>AI tools</h3><p>LLM integration, prompt engineering, GitHub Copilot, ChatGPT, Claude</p></div>
+</div>
+</div></section>
+
+<section id="wins"><div class="wrap">
+<h2>Achievements</h2>
+<div class="wins">
+<div class="win"><b>1st place</b>Best Innovative Idea Competition, Oman (2026)</div>
+<div class="win"><b>1st place</b>Startup Bootcamp Competition (2026)</div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>Education and certifications</h2>
+<div class="cols">
+<div>
+<h3>Bachelor of Software Engineering, 2026</h3>
+<p>University of Technology and Applied Sciences – Ibri, Oman<br>GPA: 2.72</p>
+</div>
+<div>
+<ul>
+<li>CompTIA Security+ Programme Training (Jun 2025)</li>
+<li>AWS Academy Cloud Foundations (Dec 2024)</li>
+<li>Professional International Certified Trainer (TOT), Magic Global Institute &amp; Metaverse Training Academy (Jul 2024)</li>
+<li>Speed Reading &amp; Memory Activation Mind Mapping Practitioner (Jul 2024)</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Looking for software development and IT support roles in Oman.</p>
+<div class="btns">
+<a class="btn" href="mailto:alnaimee2002@gmail.com">alnaimee2002@gmail.com</a>
+<a class="btn alt" href="https://wa.me/96897858277" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 8.5c.3 3 2.9 5.700 6 6.500l1.500-1.500-2-1-1 .8c-1-.4-1.900-1.300-2.300-2.300l.8-1-1-2z"/></svg>WhatsApp</a>
+<a class="btn alt" href="tel:+96897858277"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+968 97858277</a>
+<a class="btn alt" href="https://www.linkedin.com/in/imaduddin-al-naeemi-95730b417" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn alt" href="https://github.com/Emadaldin-OM" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div></section>
+
+<footer><div class="wrap">© Imadaldin Alnaimee</div></footer>
+
+<script>
+(function(){
+var lead={
+dev:"Software engineering graduate (2026) who built Misfar, an AI-powered tourism platform for Oman, end to end: database, REST API, and React interface. I also built W2V, a B2B waste-exchange platform, on my own. Winner of two innovation and startup competitions.",
+it:"Software engineering graduate (2026) with hands-on IT support experience from a graduation training at Al Buraimi Health City: resolving end-user issues, network configuration, device deployment, data migration, user setup and training, and printer support."
+};
+var bd=document.getElementById('b-dev'),bi=document.getElementById('b-it'),l=document.getElementById('lead');
+function set(k){
+l.textContent=lead[k];
+bd.setAttribute('aria-pressed',k==='dev');bi.setAttribute('aria-pressed',k==='it');
+document.querySelectorAll('[data-k]').forEach(function(e){e.hidden=e.getAttribute('data-k')!==k;});
+}
+bd.onclick=function(){set('dev')};bi.onclick=function(){set('it')};
+set('dev');
+})();
+</script>
+</body>
+</html>
